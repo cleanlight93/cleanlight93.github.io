@@ -6,7 +6,7 @@ tags:
 description: Newton's Method
 draft: "true"
 ---
-![[KOFR_OIS_이론가 계산 예시 1.xlsb]]**_First Updated: 2026.12.28._**
+**_First Updated: 2026.12.28._**
 
 **_Last Updated: 2026.12.28._**
 
