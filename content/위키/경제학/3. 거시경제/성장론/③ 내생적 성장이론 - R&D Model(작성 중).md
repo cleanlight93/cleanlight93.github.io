@@ -7,4 +7,5 @@ tags:
   - RnD
   - 내생적성장
 description: ③ 내생적 성장이론 - R&D Model
+draft: "true"
 ---

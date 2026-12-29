@@ -8,4 +8,5 @@ tags:
   - 외생적성장
   - AK
 description: ② 내생적 성장이론 - AK, Human Capital Model
+draft: "true"
 ---

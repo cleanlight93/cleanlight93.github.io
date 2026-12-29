@@ -3,6 +3,7 @@ title:
 date:
 tags:
 description:
+draft: "true"
 ---
 ## 1. DB에 들어가야할 정보들
 ---

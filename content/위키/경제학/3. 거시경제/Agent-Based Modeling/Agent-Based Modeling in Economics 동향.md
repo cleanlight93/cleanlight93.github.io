@@ -6,6 +6,7 @@ tags:
   - ABM
   - Agent-Based-Modeling
 description: Agent-Based Modeling in Economics 동향
+draft: "true"
 ---
 * [[agent-based-modeling-at-central-banks-recent-developments-and-new-challenges.pdf|BoE(2025)-Agent-Based-Modeling at Central Banks: recent developments and new challenges]]
 

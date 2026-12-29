@@ -7,4 +7,5 @@ tags:
   - 외생적성장
   - Solow
 description: ① 외생적 성장이론 - Solow Model
+draft: "true"
 ---

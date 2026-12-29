@@ -5,6 +5,7 @@ tags:
   - Cpp
   - CMake
 description: CMake(작성 중)
+draft: "true"
 ---
 [씹어먹는 C++ - <19 - 2. C++ 프로젝트를 위한 CMake 사용법>](https://modoocode.com/332)
 
