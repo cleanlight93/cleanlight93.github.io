@@ -4,7 +4,6 @@ date: 2026-12-28
 tags:
   - 수치해석
 description: Newton's Method
-draft: "true"
 ---
 **_First Updated: 2026.12.28._**
 
